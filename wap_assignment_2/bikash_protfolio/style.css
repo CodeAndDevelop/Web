@@ -1,0 +1,287 @@
+/* Basic page setup */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    background: #f4f6f9;
+    color: #263445;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    align-items: start;
+}
+
+.left-column,
+.right-column {
+    min-width: 0;
+    padding: 6px;
+    border: 2px solid #d4d9df;
+    background: #edf1f6;
+}
+
+/* Header and navigation */
+.header {
+    padding: 20px 14px;
+    background: #203e66;
+    color: white;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0 0 5px;
+    font-size: 25px;
+}
+
+.header p {
+    margin: 0 0 15px;
+    color: #dce5f1;
+    font-size: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+nav a:hover,
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* White content cards */
+.card {
+    margin: 10px 5px;
+    padding: 12px;
+    background: white;
+    border: 1px solid #dce2e9;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+    margin: 0 0 12px;
+    color: #29496f;
+    font-size: 18px;
+}
+
+.card h3 {
+    margin: 8px 0;
+    color: #29496f;
+    font-size: 13px;
+}
+
+.card p {
+    margin: 10px 0;
+    font-size: 12px;
+}
+
+.card a,
+footer a {
+    color: #2459a6;
+}
+
+/* CSS profile avatar */
+.avatar {
+    width: 105px;
+    height: 105px;
+    margin: 0 0 10px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #cbd9ec;
+}
+
+.avatar-head {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 14px;
+    left: 37px;
+    border-radius: 50%;
+    background: #7b91b0;
+}
+
+.avatar-body {
+    width: 66px;
+    height: 48px;
+    position: absolute;
+    bottom: -5px;
+    left: 19px;
+    border-radius: 50% 50% 0 0;
+    background: #7b91b0;
+}
+
+/* Education table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+th,
+td {
+    padding: 7px 6px;
+    border: 1px solid #d5d9df;
+    text-align: left;
+}
+
+th {
+    background: #203e66;
+    color: white;
+}
+
+/* Interests */
+.interest-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 11px;
+}
+
+ul,
+ol {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+/* Contact form */
+.contact-card {
+    padding: 14px;
+}
+
+form > label {
+    display: block;
+    margin: 9px 0 3px;
+    font-size: 11px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #c9cdd2;
+    border-radius: 3px;
+    background: white;
+    font: inherit;
+    font-size: 12px;
+}
+
+fieldset {
+    margin: 12px 0;
+    padding: 7px 9px;
+    border: 1px solid #c9cdd2;
+}
+
+legend {
+    font-size: 11px;
+}
+
+.choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    margin-right: 5px;
+    font-size: 11px;
+}
+
+.choice input {
+    margin: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    margin-top: 10px;
+    padding: 7px 17px;
+    border: 0;
+    border-radius: 3px;
+    background: #203e66;
+    color: white;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+button:hover {
+    background: #315987;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    padding: 18px 8px;
+    background: #d9e3f3;
+    color: #526071;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* Responsive layout for phones and narrow screens */
+@media (max-width: 650px) {
+    body {
+        padding: 12px;
+    }
+
+    .page {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    .right-column {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 360px) {
+    .interest-columns {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
+
+
+/* Actual profile picture */
+.profile-photo {
+    display: block;
+    width: 110px;
+    height: 110px;
+    margin: 0 0 10px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 3px solid #e2eaf5;
+}

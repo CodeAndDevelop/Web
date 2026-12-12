@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bikash Kumar Bhusal | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="left-column">
+        <header class="header" id="top">
+          <h1>Bikash Kumar Bhusal</h1>
+          <p>
+            Computer Engineering student who loves building things for the web
+          </p>
+
+          <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <section class="card about" id="about">
+          <h2>About Me</h2>
+          <img
+            class="profile-photo"
+            src="profile.png"
+            alt="Bikash Kumar Bhusal"
+          />
+          <p>
+            I am a third-year computer engineering student. I enjoy solving
+            problems with code and I am learning web development this semester.
+            In my free time I like music and football.
+          </p>
+          <p>
+            Visit
+            <a href="https://developer.mozilla.org/" target="_blank"
+              >MDN Web Docs</a
+            >, my favourite place to learn HTML.
+          </p>
+        </section>
+
+        <section class="card" id="education">
+          <h2>Education</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Institution</th>
+                <th>Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bachelor (running)</td>
+                <td>Engineering College</td>
+                <td>2023 - present</td>
+              </tr>
+              <tr>
+                <td>+2 Science</td>
+                <td>Higher Secondary School</td>
+                <td>2021 - 2023</td>
+              </tr>
+              <tr>
+                <td>SEE</td>
+                <td>Secondary School</td>
+                <td>2021</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card" id="interests">
+          <h2>Interests and Goals</h2>
+          <div class="interest-columns">
+            <div>
+              <h3>My hobbies</h3>
+              <ul>
+                <li>Playing football</li>
+                <li>Listening to music</li>
+                <li>Reading tech blogs</li>
+                <li>Photography</li>
+              </ul>
+            </div>
+            <div>
+              <h3>My goals this semester</h3>
+              <ol>
+                <li>Build my own portfolio website</li>
+                <li>Learn JavaScript properly</li>
+                <li>Finish the web project on time</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="right-column" id="contact">
+        <section class="card contact-card">
+          <h2>Contact Me</h2>
+          <form action="#" method="post">
+            <label for="fullname">Full name:</label>
+            <input type="text" id="fullname" name="fullname" />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" />
+
+            <label for="phone">Phone (10 digits):</label>
+            <input type="tel" id="phone" name="phone" maxlength="10" />
+
+            <fieldset>
+              <legend>Gender</legend>
+              <label class="choice"
+                ><input type="radio" name="gender" value="male" /> Male</label
+              >
+              <label class="choice"
+                ><input type="radio" name="gender" value="female" />
+                Female</label
+              >
+              <label class="choice"
+                ><input type="radio" name="gender" value="other" /> Other</label
+              >
+            </fieldset>
+
+            <label for="program">Program:</label>
+            <select id="program" name="program">
+              <option value="">-- Select --</option>
+              <option>Computer Engineering</option>
+              <option>Software Engineering</option>
+              <option>Information Technology</option>
+            </select>
+
+            <fieldset>
+              <legend>Interests</legend>
+              <label class="choice"
+                ><input type="checkbox" name="interest" value="web" /> Web
+                development</label
+              >
+              <label class="choice"
+                ><input type="checkbox" name="interest" value="ai" /> AI</label
+              >
+              <label class="choice"
+                ><input type="checkbox" name="interest" value="networks" />
+                Networks</label
+              >
+            </fieldset>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Send</button>
+          </form>
+        </section>
+
+        <footer>
+          © 2026 Bikash Kumar Bhusal | <a href="#top">Back to top</a>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
