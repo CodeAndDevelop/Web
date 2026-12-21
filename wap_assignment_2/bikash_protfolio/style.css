@@ -268,8 +268,14 @@ footer {
         grid-template-columns: 1fr;
     }
 
+
     nav {
         gap: 10px;
+    }
+
+    button{
+        background-color:black ;
+        color:white; 
     }
 }
 

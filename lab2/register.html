@@ -4,19 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <h1>Student Registration</h1>
-    <form action="#" method="post">
-      <p>
+  <body class="registration-page">
+    <main class="registration-card">
+      <div class="registration-intro">
+        <p class="section-kicker">Student portal</p>
+        <h1>Join the <em>program.</em></h1>
+        <p>Enter your details to begin registration.</p>
+      </div>
+      <form action="#" method="post">
         <label for="name">Name:</label>
         <input type="text" id="name" name="name" required />
-      </p>
-      <p>
         <label for="email">Email:</label>
         <input type="email" id="email" name="email" required />
-      </p>
-      <p>
         <label for="phone">Phone:</label>
         <input
           type="tel"
@@ -25,8 +26,6 @@
           pattern="[0-9]{10}"
           required
         />
-      </p>
-      <p>
         <label for="program">Program:</label>
         <select id="program" name="program" required>
           <option value="">-- Select --</option>
@@ -34,8 +33,8 @@
           <option value="electronics">Electronics Engineering</option>
           <option value="civil">Civil Engineering</option>
         </select>
-      </p>
-      <button type="submit">Submit</button>
-    </form>
+        <button type="submit">Submit registration <span aria-hidden="true">↗</span></button>
+      </form>
+    </main>
   </body>
 </html>
