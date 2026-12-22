@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5fb;
+    text-align: center;
+    margin: 0;
+}
+
+nav {
+    background-color: #26364f;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav button {
+    background-color: #a9d6f5;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+h1 {
+    margin-top: 55px;
+    color: #26364f;
+}
+
+p {
+    color: #64748b;
+}
+
+#boxes {
+    margin: 35px auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#boxes button {
+    width: 150px;
+    height: 130px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Box colors when clicked */
+#red.active {
+    background-color: #ef6262;
+    color: white;
+}
+
+#yellow.active {
+    background-color: #f5cf59;
+}
+
+#green.active {
+    background-color: #55ad83;
+    color: white;
+}
+
+#blue.active {
+    background-color: #5798df;
+    color: white;
+}
+
+/* Sign-up popup */
+dialog {
+    width: 350px;
+    padding: 30px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px #0003;
+}
+
+dialog::backdrop {
+    background-color: #0008;
+}
+
+dialog h2 {
+    color: #26364f;
+    margin-bottom: 25px;
+}
+
+.close {
+    float: right;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+}
+
+form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+form button {
+    margin-top: 10px;
+    padding: 12px;
+    background-color: #26364f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 15px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    #boxes button {
+        width: 130px;
+        height: 115px;
+    }
+
+    dialog {
+        width: 75%;
+    }
+}

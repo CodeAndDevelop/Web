@@ -1,89 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header>
-        <h1>Bikash Bhusal </h1>
-        <p>I am a web developer. I have been doing this since a very long time. Love to build cool websites!</p>
-        <nav>
-    
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-                <a href="#register">Register</a>
-        </nav>
+      <h1>Bikash Bhusal</h1>
+      <p>
+        I am a web developer. I have been doing this since a very long time.
+        Love to build cool websites!
+      </p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#register">Register</a>
+      </nav>
     </header>
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <img src="pp.jpeg" alt="Profile Picture" width="200" height="200">
-            <p>I am a passionate web developer with over 10 years of experience in creating dynamic and responsive websites. I specialize in HTML, CSS, and JavaScript, and I am always eager to learn new technologies and improve my skills.</p>
+      <section id="about">
+        <h2>About Me</h2>
+        <img src="pp.jpeg" alt="Profile Picture" width="200" height="200" />
+        <p>
+          I am a passionate web developer with over 10 years of experience in
+          creating dynamic and responsive websites. I specialize in HTML, CSS,
+          and JavaScript, and I am always eager to learn new technologies and
+          improve my skills.
+        </p>
 
-            <h2>Skills</h2>
-            <ul>
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-                <li>React.js</li>
-                <li>Node.js</li>
-                <li>Responsive Design</li>
-                <li>Python</li>
-            </ul>
-        
-        
-            
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>React.js</li>
+          <li>Node.js</li>
+          <li>Responsive Design</li>
+          <li>Python</li>
+        </ul>
+      </section>
 
-        </section>
+      <section id="projects">
+        <h2>Projects</h2>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            
-                <article>
-                    <h3>Project 1</h3>
-                    <p>Description of Project 1.</p>
-                    <a href="#project1" target="_top">View Project </a>
+        <article>
+          <h3>Project 1</h3>
+          <p>Description of Project 1.</p>
+          <a href="#project1" target="_top">View Project </a>
+        </article>
+        <article>
+          <h3>Project 2</h3>
+          <p>Description of Project 2.</p>
+          <a href="#project2">View Project </a>
+        </article>
+        <article>
+          <h3>Project 3</h3>
+          <p>Description of Project 3.</p>
+          <a href="#project3">View Project </a>
+        </article>
+      </section>
 
-                </article>
-                <article>
-                    <h3>Project 2</h3>
-                    <p>Description of Project 2.</p>
-                    <a href="#project2">View Project </a>
-                </article>
-                <article>
-                    <h3>Project 3</h3>
-                    <p>Description of Project 3.</p>
-                    <a href="#project3">View Project </a>
-                </article>
+      <section id="contact">
+        <h2>Contact</h2>
 
-        </section>
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required /><br /><br />
 
-        <section id="contact">
-            <h2>Contact</h2>
-            
-            <form action="#" method="post" >
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required><br><br>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required /><br /><br />
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required><br><br>
+          <label for="message">Message:</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            cols="50"
+            required
+          ></textarea
+          ><br /><br />
 
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
-
-                <button type="submit" value="Submit">Submit</button>
-            </form>
-        </section>
+          <button type="submit" value="Submit">Submit</button>
+        </form>
+      </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Bikash Bhusal. All rights reserved.</p>
+      <p>&copy; 2026 Bikash Bhusal. All rights reserved.</p>
     </footer>
-
-</body>
+  </body>
 </html>

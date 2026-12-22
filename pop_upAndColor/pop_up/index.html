@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Boxes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>My Website</h2>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <button id="signup">Sign Up</button>
+    </nav>
+
+    <h1>Click the Boxes</h1>
+    <p>Click a box to turn its color on or off.</p>
+
+    <div id="boxes">
+        <button id="red">Red</button>
+        <button id="yellow">Yellow</button>
+        <button id="green">Green</button>
+        <button id="blue">Blue</button>
+    </div>
+
+    <dialog id="popup">
+        <button id="close" class="close">&times;</button>
+        <h2>Sign Up</h2>
+
+        <form id="signupForm">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
